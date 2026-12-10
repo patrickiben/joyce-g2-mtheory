@@ -1,0 +1,281 @@
+\begin{thebibliography}{10}
+
+\bibitem{AcharyaWitten2001}
+Bobby~S. Acharya and Edward Witten.
+\newblock Chiral fermions from manifolds of {$G_2$} holonomy.
+\newblock Preprint, arXiv:hep-th/0109152, 2001.
+\newblock URL: \url{https://arxiv.org/abs/hep-th/0109152}.
+
+\bibitem{NANOGrav15NewPhysics2023}
+Adeela Afzal et~al.
+\newblock The {NANOGrav} 15-year data set: Search for signals from new physics.
+\newblock {\em The Astrophysical Journal Letters}, 951:L11, 2023.
+\newblock NANOGrav Collaboration; arXiv:2306.16219.
+\newblock \href {https://doi.org/10.3847/2041-8213/acdc91}
+  {\path{doi:10.3847/2041-8213/acdc91}}.
+
+\bibitem{Almgren1986}
+Frederick~J. {Almgren, Jr.}
+\newblock Optimal isoperimetric inequalities.
+\newblock {\em Indiana University Mathematics Journal}, 35(3):451--547, 1986.
+\newblock \href {https://doi.org/10.1512/iumj.1986.35.35028}
+  {\path{doi:10.1512/iumj.1986.35.35028}}.
+
+\bibitem{AndersonEtAl2006}
+Lara~B. Anderson, Adam~B. Barrett, Andr{\'e} Lukas, and Masahiro Yamaguchi.
+\newblock Four-dimensional effective {M} theory on a singular {$G_2$} manifold.
+\newblock {\em Physical Review D}, 74:086008, 2006.
+\newblock arXiv:hep-th/0606285.
+\newblock \href {https://doi.org/10.1103/PhysRevD.74.086008}
+  {\path{doi:10.1103/PhysRevD.74.086008}}.
+
+\bibitem{ApruzziEtAl2023}
+Fabio Apruzzi, Federico Bonetti, I{\~n}aki {Garc{\'i}a Etxebarria}, Saghar~S.
+  Hosseini, and Sakura Sch{\"a}fer-Nameki.
+\newblock Symmetry {TFTs} from string theory.
+\newblock {\em Communications in Mathematical Physics}, 402:895--949, 2023.
+\newblock arXiv:2112.02092.
+\newblock \href {https://doi.org/10.1007/s00220-023-04737-2}
+  {\path{doi:10.1007/s00220-023-04737-2}}.
+
+\bibitem{ArkaniHamedWGC2007}
+Nima Arkani-Hamed, Lubo{\v{s}} Motl, Alberto Nicolis, and Cumrun Vafa.
+\newblock The string landscape, black holes and gravity as the weakest force.
+\newblock {\em Journal of High Energy Physics}, 06:060, 2007.
+\newblock arXiv:hep-th/0601001.
+\newblock \href {https://doi.org/10.1088/1126-6708/2007/06/060}
+  {\path{doi:10.1088/1126-6708/2007/06/060}}.
+
+\bibitem{AtiyahPatodiSinger1975}
+Michael~F. Atiyah, Vijay~K. Patodi, and Isadore~M. Singer.
+\newblock Spectral asymmetry and {Riemannian} geometry. {I}.
+\newblock {\em Mathematical Proceedings of the Cambridge Philosophical
+  Society}, 77:43--69, 1975.
+\newblock \href {https://doi.org/10.1017/S0305004100049410}
+  {\path{doi:10.1017/S0305004100049410}}.
+
+\bibitem{BlancoPilladoOlum2017}
+Jos{\'e}~J. Blanco-Pillado and Ken~D. Olum.
+\newblock Stochastic gravitational wave background from smoothed cosmic string
+  loops.
+\newblock {\em Physical Review D}, 96:104046, 2017.
+\newblock arXiv:1709.02693.
+\newblock \href {https://doi.org/10.1103/PhysRevD.96.104046}
+  {\path{doi:10.1103/PhysRevD.96.104046}}.
+
+\bibitem{CortiHaskinsNordstromPacini2015}
+Alessio Corti, Mark Haskins, Johannes Nordstr{\"o}m, and Tommaso Pacini.
+\newblock {$G_2$}-manifolds and associative submanifolds via semi-{Fano}
+  3-folds.
+\newblock {\em Duke Mathematical Journal}, 164(10):1971--2092, 2015.
+\newblock arXiv:1207.4470.
+\newblock \href {https://doi.org/10.1215/00127094-3120743}
+  {\path{doi:10.1215/00127094-3120743}}.
+
+\bibitem{CrowleyGoetteNordstrom2025}
+Diarmuid Crowley, Sebastian Goette, and Johannes Nordstr{\"o}m.
+\newblock An analytic invariant of {$G_2$} manifolds.
+\newblock {\em Inventiones mathematicae}, 239:865--907, 2025.
+\newblock arXiv:1505.02734.
+\newblock \href {https://doi.org/10.1007/s00222-024-01310-z}
+  {\path{doi:10.1007/s00222-024-01310-z}}.
+
+\bibitem{CrowleyNordstrom2015}
+Diarmuid Crowley and Johannes Nordstr{\"o}m.
+\newblock New invariants of {$G_2$}-structures.
+\newblock {\em Geometry \& Topology}, 19(5):2949--2992, 2015.
+\newblock arXiv:1211.0269.
+\newblock \href {https://doi.org/10.2140/gt.2015.19.2949}
+  {\path{doi:10.2140/gt.2015.19.2949}}.
+
+\bibitem{DamourVilenkin1997}
+Thibault Damour and Alexander Vilenkin.
+\newblock Cosmic strings and the string dilaton.
+\newblock {\em Physical Review Letters}, 78:2288--2291, 1997.
+\newblock arXiv:gr-qc/9610005.
+\newblock \href {https://doi.org/10.1103/PhysRevLett.78.2288}
+  {\path{doi:10.1103/PhysRevLett.78.2288}}.
+
+\bibitem{DwivediPlattWalpuski2023}
+Shubham Dwivedi, Daniel Platt, and Thomas Walpuski.
+\newblock Associative submanifolds in {Joyce}'s generalised {Kummer}
+  constructions.
+\newblock {\em Communications in Mathematical Physics}, 401:2327--2353, 2023.
+\newblock arXiv:2202.00522.
+\newblock \href {https://doi.org/10.1007/s00220-023-04716-7}
+  {\path{doi:10.1007/s00220-023-04716-7}}.
+
+\bibitem{EguchiHanson1979}
+Tohru Eguchi and Andrew~J. Hanson.
+\newblock Self-dual solutions to {Euclidean} gravity.
+\newblock {\em Annals of Physics}, 120(1):82--105, 1979.
+\newblock \href {https://doi.org/10.1016/0003-4916(79)90282-3}
+  {\path{doi:10.1016/0003-4916(79)90282-3}}.
+
+\bibitem{EtheredgeSDC2022}
+Muldrow Etheredge, Ben Heidenreich, Sami Kaya, Yue Qiu, and Tom Rudelius.
+\newblock Sharpening the {Distance Conjecture} in diverse dimensions.
+\newblock {\em Journal of High Energy Physics}, 12:114, 2022.
+\newblock arXiv:2206.04063.
+\newblock \href {https://doi.org/10.1007/JHEP12(2022)114}
+  {\path{doi:10.1007/JHEP12(2022)114}}.
+
+\bibitem{FriedmannWitten2003}
+Tamar Friedmann and Edward Witten.
+\newblock Unification scale, proton decay, and manifolds of {$G_2$} holonomy.
+\newblock {\em Advances in Theoretical and Mathematical Physics},
+  7(4):577--617, 2003.
+\newblock arXiv:hep-th/0211269.
+\newblock \href {https://doi.org/10.4310/ATMP.2003.v7.n4.a1}
+  {\path{doi:10.4310/ATMP.2003.v7.n4.a1}}.
+
+\bibitem{Fulton1998}
+William Fulton.
+\newblock {\em Intersection Theory}.
+\newblock Springer, Berlin, 2nd edition, 1998.
+\newblock \href {https://doi.org/10.1007/978-1-4612-1700-8}
+  {\path{doi:10.1007/978-1-4612-1700-8}}.
+
+\bibitem{Gutwein2024}
+Dominik Gutwein.
+\newblock Coassociative submanifolds in {Joyce}'s generalised {Kummer}
+  constructions.
+\newblock {\em Pure and Applied Mathematics Quarterly}, 20(2):923--954, 2024.
+\newblock Corrected version (2025), arXiv:2305.05561v2.
+\newblock \href {https://doi.org/10.4310/PAMQ.2024.v20.n2.a8}
+  {\path{doi:10.4310/PAMQ.2024.v20.n2.a8}}.
+
+\bibitem{HarveyMoore1999}
+Jeffrey~A. Harvey and Gregory~W. Moore.
+\newblock Superpotentials and membrane instantons.
+\newblock Preprint, arXiv:hep-th/9907026, 1999.
+\newblock URL: \url{https://arxiv.org/abs/hep-th/9907026}.
+
+\bibitem{HarveyLawson1982}
+Reese Harvey and H.~Blaine {Lawson, Jr.}
+\newblock Calibrated geometries.
+\newblock {\em Acta Mathematica}, 148:47--157, 1982.
+\newblock \href {https://doi.org/10.1007/BF02392726}
+  {\path{doi:10.1007/BF02392726}}.
+
+\bibitem{Hitchin2000}
+Nigel Hitchin.
+\newblock The geometry of three-forms in six and seven dimensions.
+\newblock {\em Journal of Differential Geometry}, 55(3):547--576, 2000.
+\newblock arXiv:math/0010054.
+\newblock \href {https://doi.org/10.4310/jdg/1090341263}
+  {\path{doi:10.4310/jdg/1090341263}}.
+
+\bibitem{Iben2026}
+Patrick Iben.
+\newblock A computer-assisted existence proof for a metric of full {$G_2$}
+  holonomy on a closed {Joyce} manifold at {$a = 1/250$}.
+\newblock Preprint; standalone Tier~1 verification kit archived on Zenodo,
+  2026.
+\newblock \href {https://doi.org/10.5281/zenodo.24940466}
+  {\path{doi:10.5281/zenodo.24940466}}.
+
+\bibitem{JoyceKarigiannis2021}
+Dominic Joyce and Spiro Karigiannis.
+\newblock A new construction of compact torsion-free {$G_2$}-manifolds by
+  gluing families of {Eguchi--Hanson} spaces.
+\newblock {\em Journal of Differential Geometry}, 117(2):255--343, 2021.
+\newblock arXiv:1707.09325.
+\newblock \href {https://doi.org/10.4310/jdg/1612975017}
+  {\path{doi:10.4310/jdg/1612975017}}.
+
+\bibitem{Joyce1996I}
+Dominic~D. Joyce.
+\newblock Compact {Riemannian} 7-manifolds with holonomy {$G_2$}. {I}.
+\newblock {\em Journal of Differential Geometry}, 43(2):291--328, 1996.
+\newblock \href {https://doi.org/10.4310/jdg/1214458109}
+  {\path{doi:10.4310/jdg/1214458109}}.
+
+\bibitem{Joyce1996II}
+Dominic~D. Joyce.
+\newblock Compact {Riemannian} 7-manifolds with holonomy {$G_2$}. {II}.
+\newblock {\em Journal of Differential Geometry}, 43(2):329--375, 1996.
+\newblock \href {https://doi.org/10.4310/jdg/1214458110}
+  {\path{doi:10.4310/jdg/1214458110}}.
+
+\bibitem{LambTaylorVanHaasteren2023}
+William~G. Lamb, Stephen~R. Taylor, and Rutger van Haasteren.
+\newblock Rapid refitting techniques for {Bayesian} spectral characterization
+  of the gravitational wave background using pulsar timing arrays.
+\newblock {\em Physical Review D}, 108:103019, 2023.
+\newblock arXiv:2303.15442.
+\newblock \href {https://doi.org/10.1103/PhysRevD.108.103019}
+  {\path{doi:10.1103/PhysRevD.108.103019}}.
+
+\bibitem{LukasMorris2004}
+Andr{\'e} Lukas and Stephen Morris.
+\newblock Moduli {K{\"a}hler} potential for {M} theory on a {$G_2$} manifold.
+\newblock {\em Physical Review D}, 69:066003, 2004.
+\newblock arXiv:hep-th/0305078.
+\newblock \href {https://doi.org/10.1103/PhysRevD.69.066003}
+  {\path{doi:10.1103/PhysRevD.69.066003}}.
+
+\bibitem{McLean1998}
+Robert~C. McLean.
+\newblock Deformations of calibrated submanifolds.
+\newblock {\em Communications in Analysis and Geometry}, 6(4):705--747, 1998.
+\newblock \href {https://doi.org/10.4310/CAG.1998.v6.n4.a4}
+  {\path{doi:10.4310/CAG.1998.v6.n4.a4}}.
+
+\bibitem{PapadopoulosTownsend1995}
+George Papadopoulos and Paul~K. Townsend.
+\newblock Compactification of {$D=11$} supergravity on spaces of exceptional
+  holonomy.
+\newblock {\em Physics Letters B}, 357(1--2):300--306, 1995.
+\newblock arXiv:hep-th/9506150.
+\newblock \href {https://doi.org/10.1016/0370-2693(95)00929-F}
+  {\path{doi:10.1016/0370-2693(95)00929-F}}.
+
+\bibitem{Platt2025}
+Daniel Platt.
+\newblock Existence of torsion-free {$G_2$}-structures on resolutions of
+  {$G_2$}-orbifolds using weighted {H{\"o}lder} norms.
+\newblock {\em Communications in Analysis and Geometry}, 33(7):1511--1563,
+  2025.
+\newblock arXiv:2011.00482.
+\newblock \href {https://doi.org/10.4310/CAG.260126012505}
+  {\path{doi:10.4310/CAG.260126012505}}.
+
+\bibitem{Scaduto2020}
+Christopher Scaduto.
+\newblock Computing {$\nu$}-invariants of {Joyce}'s compact {$G_2$}-manifolds.
+\newblock arXiv:2008.07239, 2020.
+
+\bibitem{SvrcekWitten2006}
+Peter Svr{\v{c}}ek and Edward Witten.
+\newblock Axions in string theory.
+\newblock {\em Journal of High Energy Physics}, 06:051, 2006.
+\newblock arXiv:hep-th/0605206.
+\newblock \href {https://doi.org/10.1088/1126-6708/2006/06/051}
+  {\path{doi:10.1088/1126-6708/2006/06/051}}.
+
+\bibitem{Taimanov2018}
+Iskander~A. Taimanov.
+\newblock Generalised {Kummer} construction and the cohomology rings of
+  {$G_2$}-manifolds.
+\newblock {\em Sbornik: Mathematics}, 209(12):1803--1811, 2018.
+\newblock arXiv:1709.05803.
+\newblock \href {https://doi.org/10.1070/SM8999} {\path{doi:10.1070/SM8999}}.
+
+\bibitem{NANOGrav15Ceffyl2026}
+{The NANOGrav Collaboration}.
+\newblock {KDE} representations of the gravitational wave background free
+  spectra present in the {NANOGrav} 15-year dataset.
+\newblock Version 2.0.0, Zenodo data set, released August 7, 2026.
+\newblock \href {https://doi.org/10.5281/zenodo.21844115}
+  {\path{doi:10.5281/zenodo.21844115}}.
+
+\bibitem{Witten1997}
+Edward Witten.
+\newblock On flux quantization in {M}-theory and the effective action.
+\newblock {\em Journal of Geometry and Physics}, 22(1):1--13, 1997.
+\newblock arXiv:hep-th/9609122.
+\newblock \href {https://doi.org/10.1016/S0393-0440(96)00042-3}
+  {\path{doi:10.1016/S0393-0440(96)00042-3}}.
+
+\end{thebibliography}

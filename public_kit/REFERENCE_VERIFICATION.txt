@@ -1,0 +1,87 @@
+G2_1AB3381D_PAPER2_V6_PUBLIC_VERIFICATION_KIT_RECEIPT
+EDITION=1ab3381dbdc97d169370dc5b55f08487c6f6b60a7564a50d4cbbb1c24aa4a047
+PAPER1_ZENODO_DOI=10.5281/zenodo.24940466
+
+=== [1/4] SHA-256 MANIFEST AND PINNED FILE-SET INTEGRITY ===
+SHA256_MANIFEST=PASS (26/26 tracked files verified against pinned list)
+
+=== [2/4] TIER 1 AST PURITY, EXACT-JSON, AND PATH-HYGIENE AUDIT ===
+TIER1_AST_PURITY=PASS (12/12 exact_rational scripts: 0 asserts, 0 float literals, 0 float() calls, 0 third-party math imports)
+TIER1_JSON_PURITY=PASS (6/6 JSON inputs: 0 float tokens; 3/3 Tier 2 scripts: 0 bare asserts; 0 local paths)
+
+=== [3/4] TIER 1 PURE EXACT-RATIONAL SUITE (SECTIONS 1-7), 18 NEGATIVE CONTROLS & LIVE MANUSCRIPT AUDIT ===
+PAPER2_V6_TIER1_EXACT_RATIONAL_SUITE
+EDITION=1ab3381dbdc97d169370dc5b55f08487c6f6b60a7564a50d4cbbb1c24aa4a047
+PAPER1_ZENODO_DOI=10.5281/zenodo.24940466
+PAPER1_COROLLARIES=PASS (k_g=1.000020480630 < k_0=1.000027308778; A_pt=0.0011698189267178 <= 0.00117001427520; Vol_g1=[0.12497603087300, 0.12500199340410]; B_bg=1.000603383)
+
+SEC2_TOPOLOGY_VERIFIER=PASS
+  CW_CELLS_K0_TO_K7=[128, 896, 2848, 4960, 5040, 3088, 1136, 208] TOTAL=18304 CHI=0 DELTA_VERIFIED=13744/13744
+  INTEGRAL_SNF_K0_TO_K7: b_Z=[1, 0, 12, 43, 43, 12, 0, 1] tor_Z=[[], [], [2], [2, 2], [2], [], [], []]
+  BETTI_F2_K0_TO_K7=[1, 0, 13, 46, 46, 13, 0, 1] LINKING=(lk(tau2,N_Z2)=1/2, lk(P_i,P_j)=[[0,1/2],[1/2,0]]) G_SYM_ON_TOR=TRIVIAL(7/7)
+  H2xH2_78_PAIRS_EXACT_Z: 24_in_Z<fa,fb,fg> 48_zero 6_pure_torsion (im_delta3_Z=78/78; t1:[(0, 5), (2, 5)], t2:[(4, 8), (4, 10), (6, 8), (6, 10)])
+  ALPHA13_46: canonical_identities=PASS splitting_relative_tf_lifts=256/4096
+  STEENROD_A2: Sq2_H2_rank=1 Sq2_H3_odd_P=[31, 34, 37, 40] H2xH3_free=65/516 div(lam)=6
+  SIGMA0_COHOMOLOGY_OVER_Q: H2=+I_12 H3=(+1)^16+(-1)^27(tr=-11) H4=(+1)^27+(-1)^16(tr=11) H5=-I_12 L(sigma0)=48
+  SIGMA0_TORSION=4/4_FIXED TUBE_FIXING=4/128 CHI_FIX_SIGMA0=48(8xFam1+2xbeta+2xgamma)
+
+SEC3_GAUGE_SYMTFT_VERIFIER=PASS
+  CODES: C_el=[12,5](idx=32) C_el^perp=[12,7](idx=128) local_RP3_ext=(0, 0, 0, 1, 1) |Z_triv_UV|=256
+  GAUGE_G1: G_ab=(1/2)delta_ab det(G^Z)=1/4 1/g_a^2=[5012.6866, 5012.6867]*xi^3 1/alpha_a=[62991.278, 62991.279]*xi^3
+  SYMTFT_DEG5_FORMAL: b0_cup_dD4(deg=5) + db0_cup_c1_cup_c1(deg=5) | U1_Z=1031 U2_Z=1038 cells F2_rank=5/5
+  WITTEN_DYONS_4096: indices=(1,4,4,16) 15/15_pure_mag 8/8_unscreenable_dyons
+  M5_WALL_TQFT: k_CS=1/2 Vol(P_Z2)=[0.499172, 0.500830] T_wall/MP^3=[1.599701, 1.605512]e-12 T_wall^(1/3)=[2.848190, 2.851694]e+14 GeV
+
+SEC4_KK_SPECTRUM_VERIFIER=PASS
+  H2_GSYM_INV_DIM=0/12 AREA_BOLT_G1=[5.021361, 5.031741]e-05 M_W=[2.442607, 2.447962]e+12 GeV*xi^(-3/2)
+  PARITY_COMASS_LOWER_BOUND: m_cl*L > 19.8651276*xi^3 (> 241699 at xi=23)
+  FLAT_SHELLS_1_TO_4=[4, 13, 38, 77] C_CF=[1.003683, 1.003684]
+  G1_KK_CLUSTER: lam1..3=[39.029584, 39.645714] lam4=[39.029584, 39.652417] lam5>=77.999236 lam18>=116.914430
+  G1_KK_MASS: m1/(2pi/L)=[0.994299, 1.002117] m1/MP=[3.152919, 3.178039]e-07 m1=[7.678368, 7.739701]e+11 GeV*xi^(-9/2)
+
+SEC5_EFT_SWAMPLAND_VERIFIER=PASS
+  NO_SCALE_ANALYTIC=7 G_AGG_MP=[1.411586, 1.416721] G_ARR_MP=[3063.929153, 3075.073374]*xi^3 DUAL_H3_PHOTOPHILIC_GRAVITOPHOBIC=2D_PASS
+  AXION_DECAY: P_cols_diag=[[3.566854, 3.579829]e-06, [1.008858, 1.012529]e-05] basis_indep_fmax=[4.118649, 4.133630]e-06 (SVP_min=3/2_PROVED)
+  TRIPLE_WGC_BOLT: R_aWGC=[14024.88, 14108.90] R_el=[14051.57, 14082.09] R_mag=[14048.74, 14084.93] S*f/MP=[7.087729, 7.130185]e-05 over_sq2=[9917.08, 9976.50] bulk=[1.409249, 1.419071]
+  SDC_7D_CONE_KK_DUAL: verts=72 max_norm2=1 saturating_rays=14 (lambda_KK >= 1/sqrt(2)); 56_ambient_E7=3/2(14/14_rays)
+  LADDER_14_SCALES (M_11:=l_p^-1, xi_*=[3.5428, 3.5470], 13/13 strict gaps, DIM_SCALING=PASS):
+     1. M_KK = 2pi/L              : [3.170997, 3.171327]e-07 M_P | [7.722392, 7.723354]e+11 GeV [xi^(-9/2)]
+     2. M_W (bolt W-boson)        : [1.002992, 1.005171]e-06 M_P | [2.442607, 2.447962]e+12 GeV [xi^(-3/2)]
+     3. ||p_k||_K,min (P_cols)    : [3.566854, 3.579829]e-06 M_P | [8.686432, 8.718207]e+12 GeV [xi^(-3)]
+     4. ||p_k||_K,max (P_cols)    : [1.008858, 1.012529]e-05 M_P | [2.456894, 2.465882]e+13 GeV [xi^(-3)]
+     5. M_11 = l_p^-1             : [1.261699, 1.261831]e-05 M_P | [3.072642, 3.073025]e+13 GeV [xi^(-7/2)]
+     6. v_Higgs (tangent, 1 bolt) : [7.096031, 7.121842]e-05 M_P | [1.728110, 1.734432]e+14 GeV [xi^(0)]
+     7. T_wall^(1/3) (P_Z2)       : [1.169534, 1.170949]e-04 M_P | [2.848190, 2.851694]e+14 GeV [xi^(-5/2)]
+     8. Delta_geo,12 (tangent)    : [2.458137, 2.467079]e-04 M_P | [5.986351, 6.008249]e+14 GeV [xi^(0)]
+     9. Lambda_CS,grav = g_aRR^-1 : [3.251954, 3.263784]e-04 M_P | [7.919550, 7.948520]e+14 GeV [xi^(-3)]
+    10. Lambda_mag = g_a M_P      : [1.412422, 1.412423]e-02 M_P | [3.439701, 3.439773]e+16 GeV [xi^(-3/2)]
+    11. M_mon,bolt                : [6.316705, 6.332973]e-02 M_P | [1.538319, 1.542314]e+17 GeV [xi^(3/2)]
+    12. g_agg^-1                  : [7.058553, 7.084228]e-01 M_P | [1.718983, 1.725272]e+18 GeV [xi^(0)]
+    13. M_P                       : [1.000000, 1.000000]e+00 M_P | [2.435320, 2.435370]e+18 GeV [xi^(0)]
+    14. M_mon,w2                  : [3.139328, 3.150845]e+02 M_P | [7.645270, 7.673473]e+20 GeV [xi^(3/2)]
+
+SEC6_STABILIZATION_VERIFIER=PASS
+  SINGLE_M2: Cl7_chirality=PASS 217_sym_fixed=(reconstructed_from_Gamma=217/217; 82 T3 + 28 T3/Z2 + 76 cap[8 rigid + 68 mobile] + 31 neck) + 12 g0_bolts(R<2/25_ratio>2.23)
+  ROW32: S/xi^3=[98906.679664, 98906.679665] log10(t_wall/s)=[21430.61, 21430.62] (at xi=1, B_4, M_P^4)
+  NO_0D_PAIRWISE: 21/21_N2 28/35_N1 0/23436_g1_sym_pairs(128_NS_sep) 384_caps||y3 384_necks_|_y3
+  MIN_0D_TRIPLE_(46,77,140): exhaustive_20159_triples(8_tied_min) S/xi^3=[593559.444197, 593559.444198] log10(t_wall/s)>=128842.91
+  PURE1_G4_FLOOR: Pi_D/Pi_B=[9919.61, 9970.83] |q.v_D|>=9920 q^T D^-1 q>=24601600 (unglued proxy 31250/pi - 2)
+  SU2_12_WALL: 12/12_T3(b0=0) 4D_kernel(3D_flat+1D_x7_runaway) log10(M_KK/Lam_GC)=[28647.9368, 28647.9369]*xi^3 tube01_sep=1/2
+
+SEC7_STRINGS_VERIFIER=PASS
+  CATALOG_54: 88_comps->41_coassoc(14_fams)+12_bolts+1_N_Z2 | Pi_4(B_t)=[5.0203415273, 5.0327549642]e-05
+  N_Z2: Vol_g1=[0.499116, 0.500886] xi^3*Gmu_UB=[1.261056, 1.265790]e-06
+  REGIME_B_FGW: Fam6(Bulk_D)=[28.6712, 28.8993]% Fam9(T4)=[44.5749, 44.8502]%
+  ANOMALY_INFLOW_54: 28/41_SC_chiral 13/41_blowup_free 0/12_bolts 0_N_Z2 (Tr(k)=n_blow/2=(2/3)(c_L-c_R))
+  FAM1_4PLUS4_SPLIT: unordered_shift_inv=PASS T_x3_in_G_sym_swaps_in_g0_and_g1=PASS
+  M2_M5_19096: 606/2915_alg 11997_disj+704_pole+2923_2D0+3080_pos(2909+89+82)+392_neg(q.v={-2: 304, -1: 64, -4: 24}, R32xFam1_c1=-1)
+
+ALL_TIER1_SECTIONS_PASSED=TRUE
+
+NEGATIVE_CONTROLS=PASS (18/18 live-perturbation controls triggered VerificationError)
+MANUSCRIPT_CLAIMS=SKIPPED (standalone kit run without --manuscript paper2_v6.tex)
+
+=== [4/4] OPTIONAL TIER 2 OBSERVATIONAL PTA AUDIT (IEEE-754) ===
+TIER2_PTA_AUDIT=SKIPPED (set G2_PTA_INPUTS_DIR to external public NANOGrav 15-yr ceffyl v2.0.0 inputs to replay Tier 2)
+
+ALL_PAPER2_V6_TIER1_CHECKS_PASSED=TRUE
