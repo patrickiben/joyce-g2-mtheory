@@ -1,4 +1,23 @@
-# Exact Topology, Generalized Symmetries, KK Spectrum, and Swampland Structure of M-Theory on a Joyce $G_2$-Manifold at $a = 1/250$ (Paper 2, v6)
+# M-theory on a Joyce G₂ manifold
+
+**What can the shape of seven extra dimensions tell us about four-dimensional physics?** This paper studies which features follow from the topology of a Joyce manifold and which require a specific way of measuring lengths and angles.
+
+[Read the M-theory paper](manuscript/paper2_v6.pdf) · [Verification kit and inputs](public_kit/README.md)
+
+## Where this fits in the G₂ program
+
+- **Topology.** The integral cohomology calculation describes how the underlying space fits together. It does not require a choice of metric.
+- **Geometry and physics.** The paper uses bounds from the [a = 1/250 construction](https://github.com/patrickiben/joyce-g2-a250) to separate the four lowest positive eigenvalues of the scalar Laplacian from the fifth. This gap matters for the Kaluza–Klein spectrum. The result depends on the geometric assumptions of that construction.
+
+The shared tutorial and companion below introduce the geometry through the [later proof at a = 1/300](https://github.com/patrickiben/joyce-g2-a300). Applying the physics analysis at a different scale would require checking the metric bounds again.
+
+**[Video tutorial · 5:16](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html)** · **[Interactive module](https://patrickiben.github.io/patrickiben/g2/)** · **[Educational companion (PDF)](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf)** · [Chapters and transcript](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html)
+
+<a href="https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/g2/tutorial/cover.png" width="448" alt="Watch G₂ Geometry: How Small Is Small Enough?"></a>
+
+[Explore the 1/300 contraction lab](https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox)
+
+## Exact Topology, Generalized Symmetries, KK Spectrum, and Swampland Structure of M-Theory on a Joyce $G_2$-Manifold at $a = 1/250$ (Paper 2, v6)
 
 [![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24955849.svg)](https://doi.org/10.5281/zenodo.24955849)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
