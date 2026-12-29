@@ -11,11 +11,13 @@
 
 The shared tutorial and companion below introduce the geometry through the [later proof at a = 1/300](https://github.com/patrickiben/joyce-g2-a300). Applying the physics analysis at a different scale would require checking the metric bounds again.
 
-**[YouTube tutorial · 5:16](https://youtu.be/dUPDVfj7xZI)** · **[Interactive module](https://patrickiben.github.io/patrickiben/g2/)** · **[Educational companion (PDF)](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf)** · [Chapters and transcript](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html)
+**[Background on the 1/300 example · YouTube, 5:16](https://youtu.be/dUPDVfj7xZI)** · **[Interactive module](https://patrickiben.github.io/patrickiben/g2/)** · **[Educational companion (PDF)](https://github.com/patrickiben/joyce-g2-a300/blob/main/education/G2_A300_Companion.pdf)** · [Chapters and transcript](https://patrickiben.github.io/patrickiben/g2/tutorial/transcript.html)
 
 <a href="https://youtu.be/dUPDVfj7xZI"><img src="https://raw.githubusercontent.com/patrickiben/patrickiben/main/docs/g2/tutorial/cover.png" width="448" alt="Watch G₂ Geometry: How Small Is Small Enough?"></a>
 
 [Explore the 1/300 contraction lab](https://patrickiben.github.io/patrickiben/g2/tutorial/lab.html#sec-sandbox)
+
+**Related work.** The [G₂ interval project](https://github.com/patrickiben/joyce-g2-interval) follows the period as the scale varies from 1/300 to 1/100. [Watch the interval tutorial](https://youtu.be/aqZXUMOGEQg) or [explore the interactive lab](https://patrickiben.github.io/joyce-g2-interval/education/Marked_G2_Interactive_Lab.html).
 
 ## Exact Topology, Generalized Symmetries, KK Spectrum, and Swampland Structure of M-Theory on a Joyce $G_2$-Manifold at $a = 1/250$ (Paper 2, v6)
 
