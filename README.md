@@ -1,6 +1,8 @@
 # M-theory on a Joyce G₂ manifold
 
-**What can the shape of seven extra dimensions tell us about four-dimensional physics?** This paper studies which features follow from the topology of a Joyce manifold and which require a specific way of measuring lengths and angles.
+**Which features of four-dimensional physics can you infer from the shape of seven extra dimensions?** On a Joyce manifold, the answer depends on what you know about the space. Its topology constrains the symmetries. To separate the lowest vibration modes, you also need quantitative control of distances.
+
+The paper connects an exact topological calculation to a study of the Kaluza–Klein spectrum. The two results have different assumptions, so you can follow either argument separately.
 
 [Read the M-theory paper](manuscript/paper2_v6.pdf) · [Verification kit and inputs](public_kit/README.md)
 
